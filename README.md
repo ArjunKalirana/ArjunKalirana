@@ -310,15 +310,13 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 > 🤖 Auto-updates every day via [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) GitHub Action
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 43.0 kB Used in GitHub's Storage 
+> 📦 47.0 kB Used in GitHub's Storage 
  > 
-> 🏆 1,147 Contributions in the Year 2026
+> 🏆 1,149 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -329,21 +327,21 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                383 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
-🌆 Daytime                885 commits         ██████░░░░░░░░░░░░░░░░░░░   25.10 % 
-🌃 Evening                1872 commits        █████████████░░░░░░░░░░░░   53.09 % 
-🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+🌞 Morning                411 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+🌆 Daytime                1014 commits        ███████░░░░░░░░░░░░░░░░░░   27.39 % 
+🌃 Evening                1891 commits        █████████████░░░░░░░░░░░░   51.08 % 
+🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   549 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.57 % 
-Tuesday                  638 commits         █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
-Wednesday                400 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
-Thursday                 585 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
-Friday                   477 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
-Saturday                 363 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-Sunday                   514 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
+Monday                   605 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
+Tuesday                  712 commits         █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
+Wednesday                400 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+Thursday                 599 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
+Friday                   506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+Saturday                 366 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+Sunday                   514 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
 ```
 
 
@@ -382,7 +380,7 @@ Python                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ArjunKalirana/ArjunKalirana/main/assets/bar_graph.png)
 
 
- Last Updated on 01/11/2026 04:10:49 UTC
+ Last Updated on 15/12/2026 15:29:41 UTC
 <!--END_SECTION:waka-->
 
 <br/>
