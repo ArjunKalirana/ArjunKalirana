@@ -309,6 +309,8 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 
 > 🤖 Auto-updates every day via [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) GitHub Action
 
+> ⚠️ The `WAKATIME_API_KEY` repository secret must contain a WakaTime OAuth access token from [wakatime.com/oauth](https://wakatime.com/oauth), not the write-only API key used by WakaTime plugins. The action input and secret name remain unchanged.
+
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
 
