@@ -316,34 +316,34 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 
 **🐱 My GitHub Data** 
 
-> 📦 50.2 kB Used in GitHub's Storage 
+> 📦 50.7 kB Used in GitHub's Storage 
  > 
-> 🏆 1,149 Contributions in the Year 2026
+> 🏆 1,160 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 28 Public Repositories 
  > 
-> 🔑 4 Private Repositories 
+> 🔑 5 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                415 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-🌆 Daytime                1030 commits        ███████░░░░░░░░░░░░░░░░░░   27.67 % 
-🌃 Evening                1891 commits        █████████████░░░░░░░░░░░░   50.81 % 
-🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
+🌞 Morning                420 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+🌆 Daytime                1041 commits        ███████░░░░░░░░░░░░░░░░░░   27.82 % 
+🌃 Evening                1895 commits        █████████████░░░░░░░░░░░░   50.64 % 
+🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   613 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
-Tuesday                  722 commits         █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-Wednesday                400 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-Thursday                 601 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-Friday                   506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-Saturday                 366 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
-Sunday                   514 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
+Monday                   617 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
+Tuesday                  727 commits         █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
+Wednesday                401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
+Thursday                 602 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
+Friday                   506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
+Saturday                 370 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+Sunday                   519 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
 ```
 
 
@@ -368,11 +368,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               7 repos             ███████░░░░░░░░░░░░░░░░░░   26.92 % 
-HTML                     5 repos             █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
-C#                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+JavaScript               7 repos             ██████░░░░░░░░░░░░░░░░░░░   25.93 % 
+HTML                     5 repos             █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Python                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
+C#                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
 ```
 
 
@@ -382,7 +382,7 @@ Python                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ArjunKalirana/ArjunKalirana/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 04:10:41 UTC
+ Last Updated on 28/12/2026 04:39:49 UTC
 <!--END_SECTION:waka-->
 
 <br/>
