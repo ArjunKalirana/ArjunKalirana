@@ -316,7 +316,7 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 
 **🐱 My GitHub Data** 
 
-> 📦 51.0 kB Used in GitHub's Storage 
+> 📦 43.5 kB Used in GitHub's Storage 
  > 
 > 🏆 1,160 Contributions in the Year 2026
  > 
@@ -329,21 +329,21 @@ ESP32 Sensors → LoRa Mesh → MQTT Broker
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                420 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
-🌆 Daytime                1041 commits        ███████░░░░░░░░░░░░░░░░░░   27.82 % 
-🌃 Evening                1895 commits        █████████████░░░░░░░░░░░░   50.64 % 
-🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+🌞 Morning                422 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
+🌆 Daytime                1049 commits        ███████░░░░░░░░░░░░░░░░░░   27.96 % 
+🌃 Evening                1895 commits        █████████████░░░░░░░░░░░░   50.51 % 
+🌙 Night                  386 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   617 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
-Tuesday                  727 commits         █████░░░░░░░░░░░░░░░░░░░░   19.43 % 
-Wednesday                401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
-Thursday                 602 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
-Friday                   506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
-Saturday                 370 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
-Sunday                   519 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
+Monday                   621 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+Tuesday                  732 commits         █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+Wednesday                401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
+Thursday                 603 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+Friday                   506 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+Saturday                 370 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+Sunday                   519 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
 ```
 
 
@@ -382,7 +382,7 @@ Shell                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ArjunKalirana/ArjunKalirana/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:51:06 UTC
+ Last Updated on 30/12/2026 04:51:57 UTC
 <!--END_SECTION:waka-->
 
 <br/>
